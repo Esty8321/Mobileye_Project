@@ -1,4 +1,5 @@
-const BASE = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
+// api.ts
+const BASE = import.meta.env.VITE_API_BASE || "http://192.168.50.7:8000";
 
 /** GET /classes — optional (if you want to display the model’s class names) */
 export async function getClasses(): Promise<string[]> {
